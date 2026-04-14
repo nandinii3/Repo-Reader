@@ -10,18 +10,14 @@
 
 ---
 
-## 📌 Overview
+## Overview
+<img width="1915" height="969" alt="Screenshot 2026-04-14 191109" src="https://github.com/user-attachments/assets/baacc324-1995-4eae-995b-a7f0465ec4fd" />
+<img width="1914" height="965" alt="Screenshot 2026-04-14 191130" src="https://github.com/user-attachments/assets/34cf9434-6ca4-4f30-be6a-a54b9036d437" />
 
 **Repo Reader** is an intelligent system that evaluates any public GitHub repository and converts it into a meaningful **Score + Summary + Personalized Roadmap**. It acts as a *Repository Mirror* reflecting the real strengths and weaknesses of a developer's project exactly as a recruiter or technical mentor would see it.
-
 ---
 
-## 🖥️ Demo
-
-
----
-
-## ✨ Features
+##  Features
 
 - **Multi-Dimensional Scoring** — Evaluates 5 dimensions with a research-backed weighted model
 - **Behavioral Commit Analysis** — Detects commit consistency, bursts vs. steady work, and message quality
@@ -49,7 +45,7 @@
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -66,7 +62,7 @@
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 repo_reader/
@@ -97,7 +93,7 @@ repo_reader/
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### 1. Clone the repository
 
@@ -131,8 +127,8 @@ python -m spacy download en_core_web_sm
 Create a `.env` file in the root directory:
 
 ```env
-GITHUB_TOKEN=ghp_your_github_personal_access_token
-GROQ_API_KEY=gsk_your_groq_api_key
+GITHUB_TOKEN= your_github_personal_access_token
+GROQ_API_KEY= your_groq_api_key
 ```
 
 ### 5. Run the app
@@ -192,36 +188,14 @@ Improvement Roadmap:
 
 ---
 
-## 🔬 Research Depth
-
-What sets Repo Reader apart from a simple rule-based checker:
-
-**Behavioral Commit Insights** — Instead of just counting commits, the system measures commit frequency over time, detects contribution bursts vs. steady work, and scores message quality using regex pattern matching.
-
-**NLP README Analysis** — Uses spaCy for sentence-level clarity scoring and textstat for Flesch readability — not just keyword matching.
-
-**Real-World Relevance Score** — Scans across description, README, and file paths for 24 industry-grade keywords to estimate how production-ready a project is.
-
-**Smart Weighted Scoring** — Each dimension contributes a calibrated weight to the final score, making results interpretable and reproducible.
-
----
-
-## 🤝 Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
----
-
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 👤 Author
+##  Author
 
 Email : nandinishrivas.work@gmail.com
-
----
 
 > *"A GitHub repository is a developer's tangible work. Repo Reader makes that work speak for itself."*
