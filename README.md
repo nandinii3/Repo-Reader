@@ -1,4 +1,4 @@
-# 🔍 Repo Reader
+# Repo Reader
 
 ### AI-based GitHub Repository Quality Analyzer with Developer Profiling and Improvement Recommendations
 
@@ -30,74 +30,6 @@
 - **AI-Powered Summary & Roadmap** — Groq (LLaMA 3.3 70B) generates honest feedback and actionable steps
 - **Light / Dark Mode Toggle** — Smooth theme switching built into the dashboard
 - **Clean Streamlit Dashboard** — Professional UI with score bars, language chips, stat cards, and roadmap cards
-
----
-
-## 🏗️ System Architecture
-
-```
-GitHub Repo URL
-      │
-      ▼
-┌─────────────────────┐
-│  data_fetch/        │  ← GitHub REST API (metadata, commits,
-│  github_client.py   │    file tree, README, branches, PRs)
-└─────────┬───────────┘
-          │
-      ┌───┴───┐
-      │       │
-      ▼       ▼
-┌──────────┐  ┌────────────────────┐
-│ nlp_     │  │ scoring_engine/    │
-│ module/  │  │ scorer.py          │
-│ readme_  │  │                    │
-│ analyzer │  │ • Code Quality     │
-│ .py      │  │ • Commit Consistency│
-│          │  │ • Project Structure│
-│ • Sections│  │ • Real-World Score │
-│ • Readab.│  └────────┬───────────┘
-│ • Clarity│           │
-└────┬─────┘           │
-     │    doc_score    │
-     └────────┬────────┘
-              │
-              ▼
-   ┌──────────────────────┐
-   │ Weighted Scoring     │
-   │                      │
-   │ Score =              │
-   │  0.25 × Code Quality │
-   │  0.20 × Docs         │
-   │  0.15 × Commits      │
-   │  0.20 × Structure    │
-   │  0.20 × Real-World   │
-   └──────────┬───────────┘
-              │
-              ▼
-   ┌──────────────────────┐
-   │ recommendation_      │
-   │ engine/              │
-   │ roadmap_generator.py │
-   │                      │
-   │  Groq API            │
-   │  (LLaMA 3.3 70B)     │
-   │  → Summary           │
-   │  → Roadmap (5 steps) │
-   └──────────┬───────────┘
-              │
-              ▼
-   ┌──────────────────────┐
-   │  dashboard/app.py    │
-   │  Streamlit UI        │
-   │                      │
-   │  Score Card          │
-   │  Dimension Bars      │
-   │  AI Summary          │
-   │  README Coverage     │
-   │  Improvement Roadmap │
-   └──────────────────────┘
-```
-
 ---
 
 ## 📊 Scoring Model
@@ -111,9 +43,9 @@ GitHub Repo URL
 | Real-World Relevance | 20% | Industry keywords: Docker, CI/CD, API, auth, cloud, DB |
 
 **Badge Levels:**
-- 🟡 `Beginner` — 0 to 40
-- 🔵 `Intermediate` — 41 to 70
-- 🟢 `Advanced` — 71 to 100
+- `Beginner` — 0 to 40
+- `Intermediate` — 41 to 70
+- `Advanced` — 71 to 100
 
 ---
 
@@ -215,13 +147,6 @@ python main.py https://github.com/owner/repository
 
 ---
 
-## 🚀 Usage
-
-1. Open the app at `http://localhost:8501`
-2. Paste any **public** GitHub repository URL into the input field
-3. Click **Analyze**
-4. View your Score, Dimension Breakdown, AI Summary, README Coverage, and Improvement Roadmap
-
 ### CLI Usage
 
 ```bash
@@ -295,8 +220,7 @@ This project is licensed under the MIT License.
 
 ## 👤 Author
 
-Built for the **GitGrade Hackathon** — UnsaidTalks  
-Theme: AI + Code Analysis + Developer Profiling
+Email : nandinishrivas.work@gmail.com
 
 ---
 
