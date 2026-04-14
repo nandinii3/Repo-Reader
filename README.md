@@ -14,7 +14,8 @@
 <img width="1915" height="969" alt="Screenshot 2026-04-14 191109" src="https://github.com/user-attachments/assets/baacc324-1995-4eae-995b-a7f0465ec4fd" />
 <img width="1914" height="965" alt="Screenshot 2026-04-14 191130" src="https://github.com/user-attachments/assets/34cf9434-6ca4-4f30-be6a-a54b9036d437" />
 
-**Repo Reader** is an intelligent system that evaluates any public GitHub repository and converts it into a meaningful **Score + Summary + Personalized Roadmap**. It acts as a *Repository Mirror* reflecting the real strengths and weaknesses of a developer's project exactly as a recruiter or technical mentor would see it.
+Repo Reader is an intelligent system that evaluates any public GitHub repository and converts it into a meaningful Score + Summary + Personalized Roadmap. It acts as a Repository Mirror reflecting the real strengths and weaknesses of a developer's project exactly as a recruiter or technical mentor would see it.
+
 ---
 
 ##  Features
@@ -28,7 +29,7 @@
 - **Clean Streamlit Dashboard** — Professional UI with score bars, language chips, stat cards, and roadmap cards
 ---
 
-## 📊 Scoring Model
+## Scoring Model
 
 | Dimension | Weight | What It Measures |
 |---|---|---|
@@ -47,18 +48,7 @@
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| **Language** | Python 3.10+ |
-| **Frontend / UI** | Streamlit |
-| **GitHub Data** | GitHub REST API v3 via `requests` |
-| **NLP** | spaCy (`en_core_web_sm`), `textstat`, `nltk` |
-| **Scoring / ML** | `scikit-learn`, custom weighted model |
-| **AI Summary & Roadmap** | Groq API — LLaMA 3.3 70B Versatile |
-| **Environment** | `python-dotenv` |
-| **HTTP Client** | `requests`, `httpx` |
-| **Git Analysis** | `gitpython` |
-| **Data Handling** | `pandas` |
+Python • Streamlit • GitHub API • NLP (spaCy, NLTK, textstat) • scikit-learn • Groq (LLaMA 3.3) • pandas • requests/httpx • GitPython
 
 ---
 
