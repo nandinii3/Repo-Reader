@@ -40,9 +40,9 @@ Repo Reader is an intelligent system that evaluates any public GitHub repository
 | Real-World Relevance | 20% | Industry keywords: Docker, CI/CD, API, auth, cloud, DB |
 
 **Badge Levels:**
-- `Beginner` — 0 to 40
-- `Intermediate` — 41 to 70
-- `Advanced` — 71 to 100
+- `Beginner` 0 to 40
+- `Intermediate` 41 to 70
+- `Advanced` 71 to 100
 
 ---
 
