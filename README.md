@@ -58,25 +58,25 @@ Python • Streamlit • GitHub API • NLP (spaCy, NLTK, textstat) • scikit-l
 repo_reader/
 │
 ├── dashboard/
-│   └── app.py                  # Streamlit UI — full dashboard
+│   └── app.py                  
 │
 ├── data_fetch/
-│   └── github_client.py        # GitHub API — all data fetching
+│   └── github_client.py        
 │
 ├── nlp_module/
-│   └── readme_analyzer.py      # README NLP analysis
+│   └── readme_analyzer.py      
 │
 ├── recommendation_engine/
-│   └── roadmap_generator.py    # Groq AI summary + roadmap
+│   └── roadmap_generator.py    
 │
 ├── scoring_engine/
-│   └── scorer.py               # Weighted scoring engine
+│   └── scorer.py               
 │
 ├── utils/
-│   └── helper.py               # Shared utilities
+│   └── helper.py               
 │
-├── main.py                     # CLI entry point + pipeline wiring
-├── .env                        # API keys (not committed)
+├── main.py                     
+├── .env                        
 ├── .gitignore
 └── requirements.txt
 ```
